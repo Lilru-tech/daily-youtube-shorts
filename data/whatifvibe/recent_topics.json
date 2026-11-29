@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-18",
-    "slot": "afternoon",
-    "title": "What If You Keep Losing Time? ⏳",
-    "video_id": "hT0CpNe-_pw"
-  },
-  {
-    "date": "2026-11-18",
     "slot": "evening",
     "title": "What If Your Loved Ones Aren't Who They Seem? 🤯",
     "video_id": "fP5la-AacAs"
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "What If You Stop Blinking for 24 Hours? 😱",
     "video_id": "bsr3HMOLjaE"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "evening",
+    "title": "What If Gravity Vanished Instantly? 🤯",
+    "video_id": "E-d-8iBxTTI"
   }
 ]
