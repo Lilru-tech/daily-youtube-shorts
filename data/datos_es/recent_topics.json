@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "slot": "afternoon",
-    "title": "🤯 Tu decisión NO es tuya",
-    "video_id": "VPKPtTJvJX8"
-  },
-  {
     "date": "2026-11-20",
     "slot": "evening",
     "title": "🧠 Tu cerebro te engaña así",
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🤯 El espejo te ESCONDE algo",
     "video_id": "HDEcQARQveo"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "morning",
+    "title": "😱 Esto te VIGILA al dormir",
+    "video_id": "r96BG4R-jDc"
   }
 ]
