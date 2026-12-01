@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "slot": "evening",
-    "title": "What If Reality Glitches Around You? 😵‍💫",
-    "video_id": "okeEOjYVNhk"
-  },
-  {
     "date": "2026-11-20",
     "slot": "morning",
     "title": "What If Gravity Just... Vanished? 🤯",
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If Light Had Weight? 🤯",
     "video_id": "rWvy5QrQDJA"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "morning",
+    "title": "What If Earth Lost Oxygen for 5 Seconds? 😱",
+    "video_id": "UpETquiGdLw"
   }
 ]
