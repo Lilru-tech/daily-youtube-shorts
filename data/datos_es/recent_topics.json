@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "slot": "afternoon",
-    "title": "🤯 Esta trampa mental te DOMINA",
-    "video_id": "Y4CedUgzN0Q"
-  },
-  {
     "date": "2026-11-21",
     "slot": "morning",
     "title": "💀 Nadie te dijo esta verdad",
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Esto te hace odiar lo que AMAS",
     "video_id": "MhoWTEtoDsU"
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "morning",
+    "title": "🧠 Nadie procesa esto bien",
+    "video_id": "YROY2N35FaE"
   }
 ]
