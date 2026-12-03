@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-22",
-    "slot": "afternoon",
-    "title": "What If You Experienced Perfect Silence? 🤫",
-    "video_id": "-45bKBcvv9k"
-  },
-  {
-    "date": "2026-11-22",
     "slot": "evening",
     "title": "What If You Fell Through a Wormhole? 🤯",
     "video_id": "rwZLZa2DTvw"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If You Fell Into Jupiter? 🪐",
     "video_id": "-sA9e2aHScM"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "afternoon",
+    "title": "What If You Stopped Sleeping Forever? 🧠",
+    "video_id": "VZAUBOpcLi8"
   }
 ]
