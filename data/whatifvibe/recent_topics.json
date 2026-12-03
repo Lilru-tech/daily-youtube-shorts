@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-22",
-    "slot": "morning",
-    "title": "What If The Sun Vanished Instantly? 🤯",
-    "video_id": "jXJLWWNKC8I"
-  },
-  {
-    "date": "2026-11-22",
     "slot": "afternoon",
     "title": "What If You Experienced Perfect Silence? 🤫",
     "video_id": "-45bKBcvv9k"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Touched a Black Hole? 🤯",
     "video_id": "KD6qmJ5CpEc"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "morning",
+    "title": "What If You Fell Into Jupiter? 🪐",
+    "video_id": "-sA9e2aHScM"
   }
 ]
