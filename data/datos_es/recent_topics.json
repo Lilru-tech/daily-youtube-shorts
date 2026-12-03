@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "slot": "evening",
-    "title": "👻 Tu identidad te ABANDONÓ",
-    "video_id": "lE4lgChDv6U"
-  },
-  {
     "date": "2026-11-22",
     "slot": "morning",
     "title": "👁️ Esta visión te persigue sin fin",
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Tu propia sombra te acecha",
     "video_id": "hFtocE8lbkU"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "morning",
+    "title": "🧠 Esto destruye tu memoria",
+    "video_id": "03hQ-qCRDrA"
   }
 ]
