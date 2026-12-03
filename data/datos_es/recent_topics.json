@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-22",
-    "slot": "afternoon",
-    "title": "🤥 Tu memoria te TRAICIONA",
-    "video_id": "V_0yGS12BSw"
-  },
-  {
-    "date": "2026-11-22",
     "slot": "evening",
     "title": "🤯 Tu mente te delata",
     "video_id": "m11STCb7muA"
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 Haces esto sin darte cuenta",
     "video_id": "nISx-cuHdFA"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "evening",
+    "title": "💀 Nadie contesta a eso",
+    "video_id": "4FM-DZewWDA"
   }
 ]
