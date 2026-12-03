@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-22",
-    "slot": "morning",
-    "title": "👁️ Esta visión te persigue sin fin",
-    "video_id": "oPhaKzkmtkM"
-  },
-  {
-    "date": "2026-11-22",
     "slot": "afternoon",
     "title": "🤥 Tu memoria te TRAICIONA",
     "video_id": "V_0yGS12BSw"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Esto destruye tu memoria",
     "video_id": "03hQ-qCRDrA"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "afternoon",
+    "title": "🧠 Haces esto sin darte cuenta",
+    "video_id": "nISx-cuHdFA"
   }
 ]
