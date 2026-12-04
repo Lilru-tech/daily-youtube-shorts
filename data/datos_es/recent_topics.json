@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-23",
-    "slot": "morning",
-    "title": "🤯 Tu cerebro te CONTROLA",
-    "video_id": "uXEmmNWvKek"
-  },
-  {
-    "date": "2026-11-23",
     "slot": "afternoon",
     "title": "🧠 Lo que NO ves te DOMINA",
     "video_id": "9NeILIzGdQU"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "💀 Nadie escapa de esa habitacion",
     "video_id": "cyH0viVTtYw"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "afternoon",
+    "title": "🧠 Tu mente te miente hoy",
+    "video_id": "LZb90cX4dzw"
   }
 ]
