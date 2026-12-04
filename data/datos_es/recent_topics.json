@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-24",
-    "slot": "afternoon",
-    "title": "👁️ Tu reflejo te OBSERVABA",
-    "video_id": "RPQfzdCgeRc"
-  },
-  {
-    "date": "2026-11-24",
     "slot": "evening",
     "title": "🤯 Tu mente te tiene atrapado",
     "video_id": "W5luYe45RIE"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Tu cerebro decide por ti",
     "video_id": "i8POzLX3UFU"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "evening",
+    "title": "💀 La casa no tiene pasillo",
+    "video_id": "aM04HNcegsU"
   }
 ]
