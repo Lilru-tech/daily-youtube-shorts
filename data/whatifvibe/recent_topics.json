@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-23",
-    "slot": "morning",
-    "title": "What If Your Reflection Wasn't You? 🪞",
-    "video_id": "4M1RF9tHARU"
-  },
-  {
-    "date": "2026-11-23",
     "slot": "afternoon",
     "title": "What If You Could NEVER Sleep Again? 🤯",
     "video_id": "DLbZE9tMlfM"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Heard Your Own Voice?",
     "video_id": "YjyvBtNxDsI"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "evening",
+    "title": "What If Your Brain Ete Itself? 🧠",
+    "video_id": "YkNC9EiTR24"
   }
 ]
