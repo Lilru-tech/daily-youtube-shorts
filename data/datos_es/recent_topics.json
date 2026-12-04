@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "slot": "afternoon",
-    "title": "🧠 Lo que NO ves te DOMINA",
-    "video_id": "9NeILIzGdQU"
-  },
-  {
     "date": "2026-11-24",
     "slot": "afternoon",
     "title": "👁️ Tu reflejo te OBSERVABA",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 Tu mente te miente hoy",
     "video_id": "LZb90cX4dzw"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "evening",
+    "title": "🧠 Tu cerebro decide por ti",
+    "video_id": "i8POzLX3UFU"
   }
 ]
