@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "slot": "evening",
-    "title": "🤯 Tu mente te delata",
-    "video_id": "m11STCb7muA"
-  },
-  {
     "date": "2026-11-23",
     "slot": "morning",
     "title": "🤯 Tu cerebro te CONTROLA",
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "💀 Nadie contesta a eso",
     "video_id": "4FM-DZewWDA"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "morning",
+    "title": "💀 Nadie escapa de esa habitacion",
+    "video_id": "cyH0viVTtYw"
   }
 ]
