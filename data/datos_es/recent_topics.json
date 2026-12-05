@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "slot": "morning",
-    "title": "🧠 Tu mente te OCULTA esto",
-    "video_id": "S85iTf3yA70"
-  },
-  {
     "date": "2026-11-25",
     "slot": "evening",
     "title": "🧠 Tu cerebro decide SIN que lo sepas",
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🤯 Tu cerebro te oculta esto",
     "video_id": "iEVXr1U23r0"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "afternoon",
+    "title": "💀 Esa voz no es tuya",
+    "video_id": "kOWPPLJaC0w"
   }
 ]
