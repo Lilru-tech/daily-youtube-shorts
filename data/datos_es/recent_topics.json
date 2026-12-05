@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-24",
-    "slot": "evening",
-    "title": "🤯 Tu mente te tiene atrapado",
-    "video_id": "W5luYe45RIE"
-  },
-  {
-    "date": "2026-11-24",
     "slot": "morning",
     "title": "🧠 Tu mente te OCULTA esto",
     "video_id": "S85iTf3yA70"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "💀 La casa no tiene pasillo",
     "video_id": "aM04HNcegsU"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "morning",
+    "title": "🤯 Tu cerebro te oculta esto",
+    "video_id": "iEVXr1U23r0"
   }
 ]
