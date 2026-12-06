@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-25",
-    "slot": "evening",
-    "title": "What If The Universe Is A Hologram? 🤯",
-    "video_id": "5_sFjqAg_9Y"
-  },
-  {
-    "date": "2026-11-25",
     "slot": "morning",
     "title": "What If Time Started SLOWING DOWN? ⏳",
     "video_id": "FTEzT2q71Zg"
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "What If Your Shadow Left Without You? 👤",
     "video_id": "muRyQiwJQ18"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "evening",
+    "title": "What If You Stopped Swallowing Saliva? 💧",
+    "video_id": "R3H9DdJZ3K0"
   }
 ]
