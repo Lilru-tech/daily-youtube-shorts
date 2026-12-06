@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-25",
-    "slot": "evening",
-    "title": "🧠 Tu cerebro decide SIN que lo sepas",
-    "video_id": "PUTO_YZS6AE"
-  },
-  {
-    "date": "2026-11-25",
     "slot": "morning",
     "title": "🤯 No ves lo que CREES ver",
     "video_id": "NaOZJngjgYo"
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "💀 Esa voz no es tuya",
     "video_id": "kOWPPLJaC0w"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "title": "💀 Nadie abre esa puerta",
+    "video_id": "9VG4UNCfzkA"
   }
 ]
