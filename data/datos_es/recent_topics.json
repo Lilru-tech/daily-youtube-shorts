@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "slot": "afternoon",
-    "title": "🧠 Tu mente te ENGAÑA así",
-    "video_id": "qZXGiSkTpjY"
-  },
-  {
     "date": "2026-11-26",
     "slot": "evening",
     "title": "😨 Esa sombra te BUSCA",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🤯 Nadie te dice esto",
     "video_id": "8UVw9UHCp3g"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "evening",
+    "title": "🧠 Tu mente miente siempre",
+    "video_id": "yiNkevnoma0"
   }
 ]
