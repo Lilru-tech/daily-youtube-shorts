@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-25",
-    "slot": "morning",
-    "title": "What If Time Started SLOWING DOWN? ⏳",
-    "video_id": "FTEzT2q71Zg"
-  },
-  {
-    "date": "2026-11-25",
     "slot": "afternoon",
     "title": "What If You Heard Your Own Death?",
     "video_id": "no_GTy3N0oE"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Stopped Swallowing Saliva? 💧",
     "video_id": "R3H9DdJZ3K0"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "morning",
+    "title": "What If Your Skeleton Turned to Glass? 🦴",
+    "video_id": "8RQKt8tX7xc"
   }
 ]
