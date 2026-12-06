@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "slot": "afternoon",
-    "title": "What If You Heard Your Own Death?",
-    "video_id": "no_GTy3N0oE"
-  },
-  {
     "date": "2026-11-26",
     "slot": "morning",
     "title": "What If Your Brain Edits Reality? 🤯",
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If Your Skeleton Turned to Glass? 🦴",
     "video_id": "8RQKt8tX7xc"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "afternoon",
+    "title": "What If You Ate Antimatter? 💥",
+    "video_id": "NvAEBqwbifg"
   }
 ]
