@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-25",
-    "slot": "morning",
-    "title": "🤯 No ves lo que CREES ver",
-    "video_id": "NaOZJngjgYo"
-  },
-  {
-    "date": "2026-11-25",
     "slot": "afternoon",
     "title": "🧠 Tu mente te ENGAÑA así",
     "video_id": "qZXGiSkTpjY"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "💀 Nadie abre esa puerta",
     "video_id": "9VG4UNCfzkA"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "afternoon",
+    "title": "🤯 Nadie te dice esto",
+    "video_id": "8UVw9UHCp3g"
   }
 ]
