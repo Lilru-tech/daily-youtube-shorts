@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-26",
-    "slot": "evening",
-    "title": "😨 Esa sombra te BUSCA",
-    "video_id": "EfhWbkz51z0"
-  },
-  {
-    "date": "2026-11-26",
     "slot": "morning",
     "title": "🧠 No eres tan LIBRE como crees",
     "video_id": "7dkT0IiVdJ0"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Tu mente miente siempre",
     "video_id": "yiNkevnoma0"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "morning",
+    "title": "🧠 Haces esto sin pensar",
+    "video_id": "_pEMNl5vHuM"
   }
 ]
