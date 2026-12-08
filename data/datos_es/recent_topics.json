@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-26",
-    "slot": "morning",
-    "title": "🧠 No eres tan LIBRE como crees",
-    "video_id": "7dkT0IiVdJ0"
-  },
-  {
-    "date": "2026-11-26",
     "slot": "afternoon",
     "title": "🧠 Tu mundo no existe",
     "video_id": "x7uKrt7gLFE"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Haces esto sin pensar",
     "video_id": "_pEMNl5vHuM"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "afternoon",
+    "title": "🧠 La trampa mental oculta",
+    "video_id": "6pcuVFAB5fI"
   }
 ]
