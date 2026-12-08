@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "slot": "afternoon",
-    "title": "🧠 Tu mundo no existe",
-    "video_id": "x7uKrt7gLFE"
-  },
-  {
     "date": "2026-11-27",
     "slot": "evening",
     "title": "🧠 Tu reflejo ESCONDE algo",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 La trampa mental oculta",
     "video_id": "6pcuVFAB5fI"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "evening",
+    "title": "🛑 Estan hackeando tu mente",
+    "video_id": "edGBY8lH8T8"
   }
 ]
