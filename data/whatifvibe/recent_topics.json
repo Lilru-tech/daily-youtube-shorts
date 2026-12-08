@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-26",
-    "slot": "afternoon",
-    "title": "What If You Saw Your Own Shadow Move?",
-    "video_id": "YtbMkSF7a60"
-  },
-  {
-    "date": "2026-11-26",
     "slot": "evening",
     "title": "What If Someone Replaced You? 😱",
     "video_id": "2O45Bj60oVQ"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If Your Blood Turned to Acid? 🩸",
     "video_id": "UFQ3m6HxrME"
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "morning",
+    "title": "What If You Drank Pure Heavy Water? 💧",
+    "video_id": "cYWhFW6fh9Y"
   }
 ]
