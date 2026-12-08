@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-27",
-    "slot": "evening",
-    "title": "🧠 Tu reflejo ESCONDE algo",
-    "video_id": "MOzxL4WN8uc"
-  },
-  {
-    "date": "2026-11-27",
     "slot": "morning",
     "title": "🤯 Tu cerebro te HACE creer esto",
     "video_id": "Z1HKFRPsTSs"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🛑 Estan hackeando tu mente",
     "video_id": "edGBY8lH8T8"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "morning",
+    "title": "🧠 Tu mente te miente",
+    "video_id": "crUNKxp-nLE"
   }
 ]
