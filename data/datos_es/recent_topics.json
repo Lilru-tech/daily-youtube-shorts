@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "slot": "afternoon",
-    "title": "😱 Tu cerebro te MANIPULA",
-    "video_id": "Fa9LvuQw6-c"
-  },
-  {
     "date": "2026-11-28",
     "slot": "evening",
     "title": "😱 Tu mente te ESCONDE esto",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 Tu mente te odia",
     "video_id": "EKMIb5agXeY"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "evening",
+    "title": "💀 Esa sombra no era mia",
+    "video_id": "L2rVRMORCZ8"
   }
 ]
