@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "slot": "evening",
-    "title": "What If Your Reflection BLINKED... Without You? 🤯",
-    "video_id": "0Pgl6cJZKQY"
-  },
-  {
     "date": "2026-11-28",
     "slot": "morning",
     "title": "What If Earth Suddenly Stopped Spinning? 🤯",
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If You Swallowed a Black Hole? 🕳️",
     "video_id": "1-7j8LCOVYQ"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "evening",
+    "title": "What If You Stopped Shivering? 🥶",
+    "video_id": "nq51pG-hwRg"
   }
 ]
