@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-27",
-    "slot": "afternoon",
-    "title": "What If You Drank Pure Mercury? 💀",
-    "video_id": "fAhFA5y3CMU"
-  },
-  {
-    "date": "2026-11-27",
     "slot": "evening",
     "title": "What If Your Reflection BLINKED... Without You? 🤯",
     "video_id": "0Pgl6cJZKQY"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Never Sleep Again? 🧠",
     "video_id": "qKL5aXPOf3Y"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "morning",
+    "title": "What If You Swallowed a Black Hole? 🕳️",
+    "video_id": "1-7j8LCOVYQ"
   }
 ]
