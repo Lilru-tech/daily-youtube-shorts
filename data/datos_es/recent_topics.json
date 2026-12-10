@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-28",
-    "slot": "morning",
-    "title": "🤯 Tu mente te SABOTEA así",
-    "video_id": "mtd3__VxwHI"
-  },
-  {
-    "date": "2026-11-28",
     "slot": "afternoon",
     "title": "🤯 No decides NADA libremente",
     "video_id": "Lbz57LAhjhY"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Tu cerebro decide antes",
     "video_id": "ezGikwl0do4"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "afternoon",
+    "title": "🧠 Tu cerebro te oculta algo",
+    "video_id": "hwTfiu0C7dc"
   }
 ]
