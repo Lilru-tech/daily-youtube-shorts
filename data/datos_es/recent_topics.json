@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "slot": "afternoon",
-    "title": "🤯 No decides NADA libremente",
-    "video_id": "Lbz57LAhjhY"
-  },
-  {
     "date": "2026-11-29",
     "slot": "morning",
     "title": "🧠 Tus recuerdos son FALSOS",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 Tu cerebro te oculta algo",
     "video_id": "hwTfiu0C7dc"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "evening",
+    "title": "🧠 Tu mente te sabotea hoy",
+    "video_id": "GMWXPlnGhwc"
   }
 ]
