@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "slot": "evening",
-    "title": "🤯 El espejo te ESCONDE algo",
-    "video_id": "HDEcQARQveo"
-  },
-  {
     "date": "2026-11-30",
     "slot": "morning",
     "title": "😱 Esto te VIGILA al dormir",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "💀 Nadie abre esa puerta",
     "video_id": "DbnNZlPUzsI"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "evening",
+    "title": "🧠 Esto destruye tu memoria",
+    "video_id": "VhOckJTqRR4"
   }
 ]
