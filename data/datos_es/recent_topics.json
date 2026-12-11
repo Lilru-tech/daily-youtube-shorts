@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-29",
-    "slot": "morning",
-    "title": "🧠 Tus recuerdos son FALSOS",
-    "video_id": "a6k67CGAH0c"
-  },
-  {
-    "date": "2026-11-29",
     "slot": "afternoon",
     "title": "🧠 Tu futuro te HABLA",
     "video_id": "zNnCze7iEP8"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Tu mente te sabotea hoy",
     "video_id": "GMWXPlnGhwc"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "morning",
+    "title": "🤯 Tu cerebro roba tu tiempo",
+    "video_id": "A2gGFNHEJWk"
   }
 ]
