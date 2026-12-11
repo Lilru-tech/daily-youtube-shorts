@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-11-29",
-    "slot": "afternoon",
-    "title": "🧠 Tu futuro te HABLA",
-    "video_id": "zNnCze7iEP8"
-  },
-  {
-    "date": "2026-11-29",
     "slot": "evening",
     "title": "🤯 El espejo te ESCONDE algo",
     "video_id": "HDEcQARQveo"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🤯 Tu cerebro roba tu tiempo",
     "video_id": "A2gGFNHEJWk"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "afternoon",
+    "title": "💀 Nadie abre esa puerta",
+    "video_id": "DbnNZlPUzsI"
   }
 ]
