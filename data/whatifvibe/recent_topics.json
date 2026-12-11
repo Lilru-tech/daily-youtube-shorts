@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "slot": "evening",
-    "title": "What If Light Had Weight? 🤯",
-    "video_id": "rWvy5QrQDJA"
-  },
-  {
     "date": "2026-11-30",
     "slot": "morning",
     "title": "What If Earth Lost Oxygen for 5 Seconds? 😱",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "What If You Stopped Producing Mucus? 🦠",
     "video_id": "3BaNayoQK8c"
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "evening",
+    "title": "What If You Fell Into the Sun? ☀️",
+    "video_id": "m6q-n-4vBA8"
   }
 ]
