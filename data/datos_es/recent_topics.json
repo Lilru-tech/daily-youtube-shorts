@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-01",
-    "slot": "afternoon",
-    "title": "🧠 La trampa mental del TIEMPO",
-    "video_id": "kI2KmcO7gKM"
-  },
-  {
-    "date": "2026-12-01",
     "slot": "evening",
     "title": "🧠 Esto te hace odiar lo que AMAS",
     "video_id": "MhoWTEtoDsU"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Tu cerebro odia la verdad",
     "video_id": "EQVPQn6e1QM"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "afternoon",
+    "title": "🧠 Tu mente te miente siempre",
+    "video_id": "8AJHB9p6kAQ"
   }
 ]
