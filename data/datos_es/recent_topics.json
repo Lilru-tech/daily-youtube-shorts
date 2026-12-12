@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "slot": "morning",
-    "title": "😱 Esto te VIGILA al dormir",
-    "video_id": "r96BG4R-jDc"
-  },
-  {
     "date": "2026-12-01",
     "slot": "afternoon",
     "title": "🧠 La trampa mental del TIEMPO",
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Esto destruye tu memoria",
     "video_id": "VhOckJTqRR4"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "morning",
+    "title": "🧠 Tu cerebro odia la verdad",
+    "video_id": "EQVPQn6e1QM"
   }
 ]
