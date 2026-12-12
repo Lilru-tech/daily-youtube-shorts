@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-02",
-    "slot": "morning",
-    "title": "🧠 Nadie procesa esto bien",
-    "video_id": "YROY2N35FaE"
-  },
-  {
-    "date": "2026-12-02",
     "slot": "afternoon",
     "title": "💀 Nadie abre esa puerta",
     "video_id": "iZF8uEb4XOk"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "💀 Nadie contesta a esa hora",
     "video_id": "tVyIIBeRFQQ"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "morning",
+    "title": "🧠 Tu cerebro te oculta todo",
+    "video_id": "0JIFhNIytI4"
   }
 ]
