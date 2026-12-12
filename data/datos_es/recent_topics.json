@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "slot": "evening",
-    "title": "🧠 Esto te hace odiar lo que AMAS",
-    "video_id": "MhoWTEtoDsU"
-  },
-  {
     "date": "2026-12-02",
     "slot": "morning",
     "title": "🧠 Nadie procesa esto bien",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 Tu mente te miente siempre",
     "video_id": "8AJHB9p6kAQ"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "evening",
+    "title": "💀 Nadie contesta a esa hora",
+    "video_id": "tVyIIBeRFQQ"
   }
 ]
