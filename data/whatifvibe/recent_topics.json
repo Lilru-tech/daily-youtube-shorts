@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-01",
-    "slot": "morning",
-    "title": "What If Earth's Magnetic Field Flipped?! 🤯",
-    "video_id": "kj18CJN0gUI"
-  },
-  {
-    "date": "2026-12-01",
     "slot": "afternoon",
     "title": "What If Our Sun Became a Black Hole? 🤯",
     "video_id": "2YPlEmMkJAY"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If You Ate ONLY SPAM? 🥫",
     "video_id": "8DxyS6BcPPY"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "afternoon",
+    "title": "What If You Stopped Pooping Forever? 💩",
+    "video_id": "Hebtalgkre4"
   }
 ]
