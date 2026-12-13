@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-02",
-    "slot": "morning",
-    "title": "What If Humans Didn't Need Sleep? 🧠",
-    "video_id": "UpHImYgrP3I"
-  },
-  {
-    "date": "2026-12-02",
     "slot": "afternoon",
     "title": "What If You Stopped Drinking Water Forever? 💀",
     "video_id": "MvZUxFAVu9o"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If You Never Closed Your Eyes? 👁️",
     "video_id": "LJMEL-B_ksA"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "afternoon",
+    "title": "What If Your Shadow Walked Away? 👤",
+    "video_id": "ifrXmpI-h4k"
   }
 ]
