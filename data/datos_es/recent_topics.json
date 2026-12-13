@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "slot": "evening",
-    "title": "🧠 Tu propia sombra te acecha",
-    "video_id": "hFtocE8lbkU"
-  },
-  {
     "date": "2026-12-03",
     "slot": "morning",
     "title": "🧠 Esto destruye tu memoria",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "💀 Tu mente borra recuerdos",
     "video_id": "Bu8d7nZbnyc"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "evening",
+    "title": "🤯 Haces esto sin querer",
+    "video_id": "5zemlk6f9AY"
   }
 ]
