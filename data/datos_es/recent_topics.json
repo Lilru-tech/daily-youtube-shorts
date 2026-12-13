@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-02",
-    "slot": "afternoon",
-    "title": "💀 Nadie abre esa puerta",
-    "video_id": "iZF8uEb4XOk"
-  },
-  {
-    "date": "2026-12-02",
     "slot": "evening",
     "title": "🧠 Tu propia sombra te acecha",
     "video_id": "hFtocE8lbkU"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Tu cerebro te oculta todo",
     "video_id": "0JIFhNIytI4"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "afternoon",
+    "title": "💀 Tu mente borra recuerdos",
+    "video_id": "Bu8d7nZbnyc"
   }
 ]
