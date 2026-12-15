@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "slot": "evening",
-    "title": "What If You Heard Your Own Voice?",
-    "video_id": "YjyvBtNxDsI"
-  },
-  {
     "date": "2026-12-04",
     "slot": "evening",
     "title": "What If Your Brain Ete Itself? 🧠",
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If You Ate Only Diamonds? 💎",
     "video_id": "bXCjpH4sjxo"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "afternoon",
+    "title": "What If You Drank Lava? 🌋",
+    "video_id": "UYirZVyau9U"
   }
 ]
