@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-04",
-    "slot": "morning",
-    "title": "💀 Nadie escapa de esa habitacion",
-    "video_id": "cyH0viVTtYw"
-  },
-  {
-    "date": "2026-12-04",
     "slot": "afternoon",
     "title": "🧠 Tu mente te miente hoy",
     "video_id": "LZb90cX4dzw"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🤯 La verdad que tu cerebro esconde",
     "video_id": "--h3mJfZpuk"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "morning",
+    "title": "🧠 Tu mente te miente hoy",
+    "video_id": "H2BKEbOhiF0"
   }
 ]
