@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-03",
-    "slot": "afternoon",
-    "title": "What If You Stopped Sleeping Forever? 🧠",
-    "video_id": "VZAUBOpcLi8"
-  },
-  {
-    "date": "2026-12-03",
     "slot": "evening",
     "title": "What If You Heard Your Own Voice?",
     "video_id": "YjyvBtNxDsI"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Drank Pure Mercury? 🌡️",
     "video_id": "yU30K1EYvXk"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "morning",
+    "title": "What If You Ate Only Diamonds? 💎",
+    "video_id": "bXCjpH4sjxo"
   }
 ]
