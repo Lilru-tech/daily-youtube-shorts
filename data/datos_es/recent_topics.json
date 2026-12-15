@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-04",
-    "slot": "afternoon",
-    "title": "🧠 Tu mente te miente hoy",
-    "video_id": "LZb90cX4dzw"
-  },
-  {
-    "date": "2026-12-04",
     "slot": "evening",
     "title": "🧠 Tu cerebro decide por ti",
     "video_id": "i8POzLX3UFU"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Tu mente te miente hoy",
     "video_id": "H2BKEbOhiF0"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "afternoon",
+    "title": "💀 Nadie abre esa puerta",
+    "video_id": "uJgAGXwvABE"
   }
 ]
