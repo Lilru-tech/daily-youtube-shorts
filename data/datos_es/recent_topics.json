@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-06",
-    "slot": "morning",
-    "title": "💀 Nadie abre esa puerta",
-    "video_id": "9VG4UNCfzkA"
-  },
-  {
-    "date": "2026-12-06",
     "slot": "afternoon",
     "title": "🤯 Nadie te dice esto",
     "video_id": "8UVw9UHCp3g"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Esto arruina tu mente",
     "video_id": "fLNKellHBTQ"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "evening",
+    "title": "💀 Nadie sale de esta habitacion",
+    "video_id": "4yCZHddJk3A"
   }
 ]
