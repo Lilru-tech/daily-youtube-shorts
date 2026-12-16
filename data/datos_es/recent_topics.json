@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-05",
-    "slot": "evening",
-    "title": "💀 La casa no tiene pasillo",
-    "video_id": "aM04HNcegsU"
-  },
-  {
-    "date": "2026-12-05",
     "slot": "morning",
     "title": "🤯 Tu cerebro te oculta esto",
     "video_id": "iEVXr1U23r0"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 La trampa mental oculta",
     "video_id": "IIUYR41cZFk"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "morning",
+    "title": "🤯 Tu cerebro te miente",
+    "video_id": "Nk56v5BJ8sA"
   }
 ]
