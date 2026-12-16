@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "slot": "afternoon",
-    "title": "💀 Esa voz no es tuya",
-    "video_id": "kOWPPLJaC0w"
-  },
-  {
     "date": "2026-12-06",
     "slot": "morning",
     "title": "💀 Nadie abre esa puerta",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 Esto destruye tu memoria",
     "video_id": "H9UXl4x2tuQ"
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "evening",
+    "title": "🧠 Esto arruina tu mente",
+    "video_id": "fLNKellHBTQ"
   }
 ]
