@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "slot": "evening",
-    "title": "🧠 Tu mente miente siempre",
-    "video_id": "yiNkevnoma0"
-  },
-  {
     "date": "2026-12-07",
     "slot": "morning",
     "title": "🧠 Haces esto sin pensar",
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Tu cerebro te engaña así",
     "video_id": "dk1yDTrID6c"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "afternoon",
+    "title": "🤯 Nadie supera esta prueba",
+    "video_id": "p3El8l7j3Js"
   }
 ]
