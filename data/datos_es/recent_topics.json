@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-06",
-    "slot": "afternoon",
-    "title": "🤯 Nadie te dice esto",
-    "video_id": "8UVw9UHCp3g"
-  },
-  {
-    "date": "2026-12-06",
     "slot": "evening",
     "title": "🧠 Tu mente miente siempre",
     "video_id": "yiNkevnoma0"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "💀 Nadie sale de esta habitacion",
     "video_id": "4yCZHddJk3A"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "morning",
+    "title": "🧠 Tu cerebro te engaña así",
+    "video_id": "dk1yDTrID6c"
   }
 ]
