@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-05",
-    "slot": "afternoon",
-    "title": "What If Your Shadow Left Without You? 👤",
-    "video_id": "muRyQiwJQ18"
-  },
-  {
-    "date": "2026-12-05",
     "slot": "evening",
     "title": "What If You Stopped Swallowing Saliva? 💧",
     "video_id": "R3H9DdJZ3K0"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Lived on a Dyson Sphere?",
     "video_id": "uaw4n1mG00I"
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "morning",
+    "title": "What If You Drank Antimatter? 💥",
+    "video_id": "Jy5kH3PLSqE"
   }
 ]
