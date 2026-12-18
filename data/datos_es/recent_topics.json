@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-08",
-    "slot": "afternoon",
-    "title": "🧠 La trampa mental oculta",
-    "video_id": "6pcuVFAB5fI"
-  },
-  {
-    "date": "2026-12-08",
     "slot": "evening",
     "title": "🛑 Estan hackeando tu mente",
     "video_id": "edGBY8lH8T8"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "💀 Nadie escapa de este sesgo",
     "video_id": "DVfEvENfaWo"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "afternoon",
+    "title": "🚪 Jamas mires hacia atras",
+    "video_id": "tLSHlv5rZuE"
   }
 ]
