@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-08",
-    "slot": "evening",
-    "title": "🛑 Estan hackeando tu mente",
-    "video_id": "edGBY8lH8T8"
-  },
-  {
-    "date": "2026-12-08",
     "slot": "morning",
     "title": "🧠 Tu mente te miente",
     "video_id": "crUNKxp-nLE"
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🚪 Jamas mires hacia atras",
     "video_id": "tLSHlv5rZuE"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "evening",
+    "title": "🤯 Nadie te dice esto",
+    "video_id": "nZdraP1hiIM"
   }
 ]
