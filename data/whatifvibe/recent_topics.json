@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-06",
-    "slot": "afternoon",
-    "title": "What If You Ate Antimatter? 💥",
-    "video_id": "NvAEBqwbifg"
-  },
-  {
-    "date": "2026-12-06",
     "slot": "evening",
     "title": "What If Your Blood Turned to Acid? 🩸",
     "video_id": "UFQ3m6HxrME"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Stopped Sleeping Forever? 🧠",
     "video_id": "wFG0Opmc0XY"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "morning",
+    "title": "What If You Stopped Breathing Right Now? 🫁",
+    "video_id": "MmquSwBiiAs"
   }
 ]
