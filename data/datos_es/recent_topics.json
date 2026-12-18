@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "slot": "morning",
-    "title": "🧠 Haces esto sin pensar",
-    "video_id": "_pEMNl5vHuM"
-  },
-  {
     "date": "2026-12-08",
     "slot": "afternoon",
     "title": "🧠 La trampa mental oculta",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🤯 Nadie supera esta prueba",
     "video_id": "p3El8l7j3Js"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "morning",
+    "title": "💀 Nadie escapa de este sesgo",
+    "video_id": "DVfEvENfaWo"
   }
 ]
