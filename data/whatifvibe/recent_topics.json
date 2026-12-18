@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "slot": "evening",
-    "title": "What If Your Blood Turned to Acid? 🩸",
-    "video_id": "UFQ3m6HxrME"
-  },
-  {
     "date": "2026-12-07",
     "slot": "morning",
     "title": "What If You Drank Pure Heavy Water? 💧",
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If You Stopped Breathing Right Now? 🫁",
     "video_id": "MmquSwBiiAs"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "afternoon",
+    "title": "What If Earth Lost Its Moon? 🌕",
+    "video_id": "OioQQYAZJQY"
   }
 ]
