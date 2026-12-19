@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-09",
-    "slot": "afternoon",
-    "title": "🧠 Tu mente te odia",
-    "video_id": "EKMIb5agXeY"
-  },
-  {
-    "date": "2026-12-09",
     "slot": "evening",
     "title": "💀 Esa sombra no era mia",
     "video_id": "L2rVRMORCZ8"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "💀 Nadie aguanta este silencio",
     "video_id": "hd0QGTu2snY"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "afternoon",
+    "title": "🧠 Haces esto sin darte cuenta",
+    "video_id": "NjU_-nGsPRc"
   }
 ]
