@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-08",
-    "slot": "evening",
-    "title": "What If You Never Sleep Again? 🧠",
-    "video_id": "qKL5aXPOf3Y"
-  },
-  {
-    "date": "2026-12-08",
     "slot": "morning",
     "title": "What If You Swallowed a Black Hole? 🕳️",
     "video_id": "1-7j8LCOVYQ"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If You Never Drank Water Again? 💧",
     "video_id": "iu0LVngVnZ8"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "afternoon",
+    "title": "What If You Ate a Black Hole? 🕳️",
+    "video_id": "-NAX-d1g0KA"
   }
 ]
