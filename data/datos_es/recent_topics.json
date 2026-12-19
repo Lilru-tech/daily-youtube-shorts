@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "slot": "evening",
-    "title": "💀 Esa sombra no era mia",
-    "video_id": "L2rVRMORCZ8"
-  },
-  {
     "date": "2026-12-10",
     "slot": "morning",
     "title": "🧠 Tu cerebro decide antes",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 Haces esto sin darte cuenta",
     "video_id": "NjU_-nGsPRc"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "evening",
+    "title": "🧠 Tu mente te miente",
+    "video_id": "2R_sMgXn36o"
   }
 ]
