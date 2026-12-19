@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-08",
-    "slot": "afternoon",
-    "title": "What If Time Went Backwards? ⏳",
-    "video_id": "PsKL-PqKQtM"
-  },
-  {
-    "date": "2026-12-08",
     "slot": "evening",
     "title": "What If You Never Sleep Again? 🧠",
     "video_id": "qKL5aXPOf3Y"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Drank Pure Water from Space?",
     "video_id": "5wvBjevtda0"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "morning",
+    "title": "What If You Never Drank Water Again? 💧",
+    "video_id": "iu0LVngVnZ8"
   }
 ]
