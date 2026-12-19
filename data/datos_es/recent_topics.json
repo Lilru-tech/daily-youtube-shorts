@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "slot": "morning",
-    "title": "🧠 Tu mente te miente",
-    "video_id": "crUNKxp-nLE"
-  },
-  {
     "date": "2026-12-09",
     "slot": "afternoon",
     "title": "🧠 Tu mente te odia",
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🤯 Nadie te dice esto",
     "video_id": "nZdraP1hiIM"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "morning",
+    "title": "💀 Nadie aguanta este silencio",
+    "video_id": "hd0QGTu2snY"
   }
 ]
