@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "slot": "evening",
-    "title": "🧠 Tu mente te sabotea hoy",
-    "video_id": "GMWXPlnGhwc"
-  },
-  {
     "date": "2026-12-11",
     "slot": "morning",
     "title": "🤯 Tu cerebro roba tu tiempo",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🛑 Esta trampa mental te destruye",
     "video_id": "gFizkluRrPw"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "evening",
+    "title": "🧠 Haces esto sin querer",
+    "video_id": "foKnhf9tMHM"
   }
 ]
