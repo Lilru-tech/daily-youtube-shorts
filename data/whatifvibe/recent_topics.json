@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "slot": "morning",
-    "title": "What If You Stopped Breathing Right Now? 🫁",
-    "video_id": "kmUpPaIfPgE"
-  },
-  {
     "date": "2026-12-10",
     "slot": "morning",
     "title": "What If You Fell Into Jupiter? 🪐",
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If Your Mirror Lived Without You? 🪞",
     "video_id": "FOy_KlF8H0U"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "afternoon",
+    "title": "What If You Swallowed a Diamond? 💎",
+    "video_id": "RotMz90kjbE"
   }
 ]
