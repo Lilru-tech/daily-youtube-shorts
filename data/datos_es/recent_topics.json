@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-11",
-    "slot": "morning",
-    "title": "🤯 Tu cerebro roba tu tiempo",
-    "video_id": "A2gGFNHEJWk"
-  },
-  {
-    "date": "2026-12-11",
     "slot": "afternoon",
     "title": "💀 Nadie abre esa puerta",
     "video_id": "DbnNZlPUzsI"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Haces esto sin querer",
     "video_id": "foKnhf9tMHM"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "morning",
+    "title": "🧠 Esto arruina tu memoria",
+    "video_id": "z0F1ltpJp2Y"
   }
 ]
