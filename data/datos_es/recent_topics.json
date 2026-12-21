@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-11",
-    "slot": "afternoon",
-    "title": "💀 Nadie abre esa puerta",
-    "video_id": "DbnNZlPUzsI"
-  },
-  {
-    "date": "2026-12-11",
     "slot": "evening",
     "title": "🧠 Esto destruye tu memoria",
     "video_id": "VhOckJTqRR4"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Esto arruina tu memoria",
     "video_id": "z0F1ltpJp2Y"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "afternoon",
+    "title": "💀 La trampa de tu mente",
+    "video_id": "qcq7mGza_J0"
   }
 ]
