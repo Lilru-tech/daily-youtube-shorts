@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "slot": "evening",
-    "title": "💀 Nadie contesta a esa hora",
-    "video_id": "tVyIIBeRFQQ"
-  },
-  {
     "date": "2026-12-13",
     "slot": "morning",
     "title": "🧠 Tu cerebro te oculta todo",
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Nadie te dice esto",
     "video_id": "PulAWizPxx8"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "afternoon",
+    "title": "🛑 Esta mentira domina tu mente",
+    "video_id": "AZs_nk3LH1I"
   }
 ]
