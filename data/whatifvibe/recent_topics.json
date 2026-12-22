@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-11",
-    "slot": "evening",
-    "title": "What If You Fell Into the Sun? ☀️",
-    "video_id": "m6q-n-4vBA8"
-  },
-  {
     "date": "2026-12-12",
     "slot": "morning",
     "title": "What If You Ate ONLY SPAM? 🥫",
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Stopped Sleeping Forever? 🧠",
     "video_id": "h7mNaX0102U"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "morning",
+    "title": "What If You Stopped Breathing Right Now? 🫁",
+    "video_id": "xtr6UQTbTEU"
   }
 ]
