@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-12",
-    "slot": "afternoon",
-    "title": "🧠 Tu mente te miente siempre",
-    "video_id": "8AJHB9p6kAQ"
-  },
-  {
-    "date": "2026-12-12",
     "slot": "evening",
     "title": "💀 Nadie contesta a esa hora",
     "video_id": "tVyIIBeRFQQ"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🤯 Tu mente te manipula...",
     "video_id": "F6mWAeYRGes"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "morning",
+    "title": "🧠 Nadie te dice esto",
+    "video_id": "PulAWizPxx8"
   }
 ]
