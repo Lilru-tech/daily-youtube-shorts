@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "slot": "evening",
-    "title": "🤯 Haces esto sin querer",
-    "video_id": "5zemlk6f9AY"
-  },
-  {
     "date": "2026-12-14",
     "slot": "morning",
     "title": "🤫 Tu cerebro te oculta cosas",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🤔 ¿Por qué me miras así?",
     "video_id": "HM8LLXnJIgc"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "evening",
+    "title": "🧠 Tu mente miente siempre",
+    "video_id": "4_jB9HLxDyA"
   }
 ]
