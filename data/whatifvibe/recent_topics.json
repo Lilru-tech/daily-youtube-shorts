@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-12",
-    "slot": "afternoon",
-    "title": "What If You Stopped Pooping Forever? 💩",
-    "video_id": "Hebtalgkre4"
-  },
-  {
-    "date": "2026-12-12",
     "slot": "evening",
     "title": "What If Your Brain Ete Itself? 🧠",
     "video_id": "cO__ffSUUuA"
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "What If You Drank Boiling Lava? 🌋",
     "video_id": "8cpaKBweP6s"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "evening",
+    "title": "What If You Fall Into Quicksand? ⏳",
+    "video_id": "Ihm-GWSFo3U"
   }
 ]
