@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-13",
-    "slot": "afternoon",
-    "title": "💀 Tu mente borra recuerdos",
-    "video_id": "Bu8d7nZbnyc"
-  },
-  {
-    "date": "2026-12-13",
     "slot": "evening",
     "title": "🤯 Haces esto sin querer",
     "video_id": "5zemlk6f9AY"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Tu cerebro te oculta todo",
     "video_id": "TrTG8lYhw9M"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "afternoon",
+    "title": "🤔 ¿Por qué me miras así?",
+    "video_id": "HM8LLXnJIgc"
   }
 ]
