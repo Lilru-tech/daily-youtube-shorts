@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-13",
-    "slot": "morning",
-    "title": "🧠 Tu cerebro te oculta todo",
-    "video_id": "0JIFhNIytI4"
-  },
-  {
-    "date": "2026-12-13",
     "slot": "afternoon",
     "title": "💀 Tu mente borra recuerdos",
     "video_id": "Bu8d7nZbnyc"
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🛑 Esta mentira domina tu mente",
     "video_id": "AZs_nk3LH1I"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "morning",
+    "title": "🧠 Tu cerebro te oculta todo",
+    "video_id": "TrTG8lYhw9M"
   }
 ]
