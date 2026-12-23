@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-13",
-    "slot": "morning",
-    "title": "What If You Never Closed Your Eyes? 👁️",
-    "video_id": "LJMEL-B_ksA"
-  },
-  {
-    "date": "2026-12-13",
     "slot": "afternoon",
     "title": "What If Your Shadow Walked Away? 👤",
     "video_id": "ifrXmpI-h4k"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If Your Shadow Stopped Moving? 👥",
     "video_id": "GtkHh5kkZoo"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "afternoon",
+    "title": "What If You Ate Pure Neutron Star Matter? 🌌",
+    "video_id": "3Wzc8L7aNAg"
   }
 ]
