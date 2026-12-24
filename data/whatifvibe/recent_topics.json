@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-14",
-    "slot": "afternoon",
-    "title": "What If You Stopped Breathing Right Now? 🫁",
-    "video_id": "azYytWVhq8s"
-  },
-  {
-    "date": "2026-12-14",
     "slot": "evening",
     "title": "What If You Drank Pure Mercury? 🌡️",
     "video_id": "yU30K1EYvXk"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If You Fall Into a Black Hole? 🕳️",
     "video_id": "8kyA5sLecT0"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "afternoon",
+    "title": "What If You Swallowed a Star? 🤯",
+    "video_id": "DKyWxeqeuAM"
   }
 ]
