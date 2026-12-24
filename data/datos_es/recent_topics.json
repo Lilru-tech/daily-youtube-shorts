@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-14",
-    "slot": "evening",
-    "title": "🤯 La verdad que tu cerebro esconde",
-    "video_id": "--h3mJfZpuk"
-  },
-  {
     "date": "2026-12-15",
     "slot": "morning",
     "title": "🧠 Tu mente te miente hoy",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🛑 Haces esto sin darte cuenta",
     "video_id": "Hifg3QiB2XA"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "evening",
+    "title": "⚠️ Tu cerebro alucina ahora",
+    "video_id": "xM51I5tWs2c"
   }
 ]
