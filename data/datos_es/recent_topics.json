@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-14",
-    "slot": "afternoon",
-    "title": "🤯 Tu cerebro te sabotea",
-    "video_id": "iX92vFXFycU"
-  },
-  {
-    "date": "2026-12-14",
     "slot": "evening",
     "title": "🤯 La verdad que tu cerebro esconde",
     "video_id": "--h3mJfZpuk"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "👀 Algo camina tras de ti",
     "video_id": "NwPM6whQPmg"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "afternoon",
+    "title": "🛑 Haces esto sin darte cuenta",
+    "video_id": "Hifg3QiB2XA"
   }
 ]
