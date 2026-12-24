@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-14",
-    "slot": "morning",
-    "title": "🤫 Tu cerebro te oculta cosas",
-    "video_id": "xv35dmzBwxA"
-  },
-  {
-    "date": "2026-12-14",
     "slot": "afternoon",
     "title": "🤯 Tu cerebro te sabotea",
     "video_id": "iX92vFXFycU"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Tu mente miente siempre",
     "video_id": "4_jB9HLxDyA"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "morning",
+    "title": "👀 Algo camina tras de ti",
+    "video_id": "NwPM6whQPmg"
   }
 ]
