@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-15",
-    "slot": "afternoon",
-    "title": "💀 Nadie abre esa puerta",
-    "video_id": "uJgAGXwvABE"
-  },
-  {
-    "date": "2026-12-15",
     "slot": "evening",
     "title": "🧠 La trampa mental oculta",
     "video_id": "IIUYR41cZFk"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "💀 La sombra no era tuya",
     "video_id": "Pp3S5bw_CBE"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "afternoon",
+    "title": "⚠️ La mentira de tu mente",
+    "video_id": "U6-QQ_AlJA4"
   }
 ]
