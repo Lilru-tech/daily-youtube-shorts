@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-14",
-    "slot": "evening",
-    "title": "What If You Drank Pure Mercury? 🌡️",
-    "video_id": "yU30K1EYvXk"
-  },
-  {
     "date": "2026-12-15",
     "slot": "morning",
     "title": "What If You Ate Only Diamonds? 💎",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "What If You Swallowed a Star? 🤯",
     "video_id": "DKyWxeqeuAM"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "evening",
+    "title": "What If Your Gravity Turned Off? 🌍",
+    "video_id": "UUwdiom_ZmQ"
   }
 ]
