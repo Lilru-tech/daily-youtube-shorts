@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "slot": "evening",
-    "title": "🧠 La trampa mental oculta",
-    "video_id": "IIUYR41cZFk"
-  },
-  {
     "date": "2026-12-16",
     "slot": "morning",
     "title": "🤯 Tu cerebro te miente",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "⚠️ La mentira de tu mente",
     "video_id": "U6-QQ_AlJA4"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "evening",
+    "title": "🧠 Tu cerebro te oculta el mundo",
+    "video_id": "0jpDRqFDkss"
   }
 ]
