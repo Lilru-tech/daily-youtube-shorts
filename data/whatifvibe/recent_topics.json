@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-15",
-    "slot": "morning",
-    "title": "What If You Ate Only Diamonds? 💎",
-    "video_id": "bXCjpH4sjxo"
-  },
-  {
-    "date": "2026-12-15",
     "slot": "afternoon",
     "title": "What If You Drank Lava? 🌋",
     "video_id": "UYirZVyau9U"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If Your Gravity Turned Off? 🌍",
     "video_id": "UUwdiom_ZmQ"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "morning",
+    "title": "What If You Touch the Sun? ☀️",
+    "video_id": "1CIQeI-mapM"
   }
 ]
