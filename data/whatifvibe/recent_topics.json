@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-15",
-    "slot": "afternoon",
-    "title": "What If You Drank Lava? 🌋",
-    "video_id": "UYirZVyau9U"
-  },
-  {
-    "date": "2026-12-15",
     "slot": "evening",
     "title": "What If You Fell Into a Black Hole? 🕳️",
     "video_id": "3jgtAYANZ5s"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If You Touch the Sun? ☀️",
     "video_id": "1CIQeI-mapM"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "afternoon",
+    "title": "What If You Never Slept Again? 🧠",
+    "video_id": "i5uRTYifuIg"
   }
 ]
