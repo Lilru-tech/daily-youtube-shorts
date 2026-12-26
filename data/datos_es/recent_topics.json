@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-16",
-    "slot": "morning",
-    "title": "🤯 Tu cerebro te miente",
-    "video_id": "Nk56v5BJ8sA"
-  },
-  {
-    "date": "2026-12-16",
     "slot": "afternoon",
     "title": "🧠 Esto destruye tu memoria",
     "video_id": "H9UXl4x2tuQ"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Tu cerebro te oculta el mundo",
     "video_id": "0jpDRqFDkss"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "morning",
+    "title": "🧠 Nadie te dice esto",
+    "video_id": "dr7HBxjFVsM"
   }
 ]
