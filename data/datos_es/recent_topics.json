@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "slot": "evening",
-    "title": "🧠 Esto arruina tu mente",
-    "video_id": "fLNKellHBTQ"
-  },
-  {
     "date": "2026-12-17",
     "slot": "evening",
     "title": "💀 Nadie sale de esta habitacion",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 Tu cerebro odia la verdad",
     "video_id": "HkR6kr90u64"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "evening",
+    "title": "🧠 Esto destruye tu memoria",
+    "video_id": "61rODKyolt4"
   }
 ]
