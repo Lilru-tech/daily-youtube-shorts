@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-16",
-    "slot": "morning",
-    "title": "What If You Swallowed a Neutron Star? 🌟",
-    "video_id": "nKk3l9RRiEY"
-  },
-  {
-    "date": "2026-12-16",
     "slot": "afternoon",
     "title": "What If You Fell Through Earth? 🤯",
     "video_id": "7t6AequeaQ4"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Stopped Drinking Water Forever? 💧",
     "video_id": "-SJRxJ6fd00"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "morning",
+    "title": "What If You Stop Breathing for 1 Hour? 🫁",
+    "video_id": "qpC8oRIXn4Q"
   }
 ]
