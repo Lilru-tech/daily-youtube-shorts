@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-17",
-    "slot": "evening",
-    "title": "💀 Nadie sale de esta habitacion",
-    "video_id": "4yCZHddJk3A"
-  },
-  {
-    "date": "2026-12-17",
     "slot": "morning",
     "title": "🧠 Tu cerebro te engaña así",
     "video_id": "dk1yDTrID6c"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Esto destruye tu memoria",
     "video_id": "61rODKyolt4"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "morning",
+    "title": "🛑 Tu cerebro te manipula",
+    "video_id": "mTUg4Kxoy7w"
   }
 ]
