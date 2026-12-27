@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-17",
-    "slot": "morning",
-    "title": "🧠 Tu cerebro te engaña así",
-    "video_id": "dk1yDTrID6c"
-  },
-  {
-    "date": "2026-12-17",
     "slot": "afternoon",
     "title": "🤯 Nadie supera esta prueba",
     "video_id": "p3El8l7j3Js"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🛑 Tu cerebro te manipula",
     "video_id": "mTUg4Kxoy7w"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "afternoon",
+    "title": "🧠 Tu mente miente siempre",
+    "video_id": "T3GTX1iR6qQ"
   }
 ]
