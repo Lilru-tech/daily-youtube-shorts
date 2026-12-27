@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "slot": "afternoon",
-    "title": "🤯 Nadie supera esta prueba",
-    "video_id": "p3El8l7j3Js"
-  },
-  {
     "date": "2026-12-18",
     "slot": "morning",
     "title": "💀 Nadie escapa de este sesgo",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 Tu mente miente siempre",
     "video_id": "T3GTX1iR6qQ"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "evening",
+    "title": "👀 Algo te mira ahora",
+    "video_id": "DwxHq9wv0aU"
   }
 ]
