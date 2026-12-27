@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-17",
-    "slot": "afternoon",
-    "title": "What If You Stopped Blinking Forever? 👁️",
-    "video_id": "IuT0rcRzc3k"
-  },
-  {
-    "date": "2026-12-17",
     "slot": "evening",
     "title": "What If You Stopped Sleeping Forever? 🧠",
     "video_id": "wFG0Opmc0XY"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "What If You Ate a Spoonful of a Neutron Star? 🤯",
     "video_id": "7PFhAYejLKw"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "afternoon",
+    "title": "What If Your Shadow Moved First? 👤",
+    "video_id": "fgCiorRe2oQ"
   }
 ]
