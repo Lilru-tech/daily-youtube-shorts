@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-18",
-    "slot": "afternoon",
-    "title": "🚪 Jamas mires hacia atras",
-    "video_id": "tLSHlv5rZuE"
-  },
-  {
-    "date": "2026-12-18",
     "slot": "evening",
     "title": "🤯 Nadie te dice esto",
     "video_id": "nZdraP1hiIM"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "💀 Vi mi propio funeral",
     "video_id": "zlxQQ9hiYgk"
+  },
+  {
+    "date": "2026-12-28",
+    "slot": "afternoon",
+    "title": "👀 Algo imita tus pasos",
+    "video_id": "SGZ7848CyQo"
   }
 ]
