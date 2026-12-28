@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-18",
-    "slot": "morning",
-    "title": "What If You Stopped Breathing Right Now? 🫁",
-    "video_id": "MmquSwBiiAs"
-  },
-  {
-    "date": "2026-12-18",
     "slot": "afternoon",
     "title": "What If Earth Lost Its Moon? 🌕",
     "video_id": "OioQQYAZJQY"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Drank Pure Heavy Water? ☠️",
     "video_id": "CQEp-yDqnlc"
+  },
+  {
+    "date": "2026-12-28",
+    "slot": "morning",
+    "title": "What If You Fell Into a Black Hole? 🕳️",
+    "video_id": "ykeWyTDL8ec"
   }
 ]
