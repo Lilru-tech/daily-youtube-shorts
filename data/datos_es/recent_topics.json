@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-19",
-    "slot": "afternoon",
-    "title": "🧠 Haces esto sin darte cuenta",
-    "video_id": "NjU_-nGsPRc"
-  },
-  {
-    "date": "2026-12-19",
     "slot": "evening",
     "title": "🧠 Tu mente te miente",
     "video_id": "2R_sMgXn36o"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Tu realidad es falsa",
     "video_id": "IdIyrOneCLI"
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "afternoon",
+    "title": "🧠 Esto destruye tu mente",
+    "video_id": "sKNO0T8mxY4"
   }
 ]
