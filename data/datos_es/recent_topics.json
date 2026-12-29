@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-19",
-    "slot": "morning",
-    "title": "💀 Nadie aguanta este silencio",
-    "video_id": "hd0QGTu2snY"
-  },
-  {
-    "date": "2026-12-19",
     "slot": "afternoon",
     "title": "🧠 Haces esto sin darte cuenta",
     "video_id": "NjU_-nGsPRc"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 ¿Por qué no recuerdas nada?",
     "video_id": "0ZkOZgfy9J8"
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "morning",
+    "title": "🧠 Tu realidad es falsa",
+    "video_id": "IdIyrOneCLI"
   }
 ]
