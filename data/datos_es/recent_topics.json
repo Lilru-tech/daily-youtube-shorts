@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "slot": "evening",
-    "title": "🤯 Nadie te dice esto",
-    "video_id": "nZdraP1hiIM"
-  },
-  {
     "date": "2026-12-19",
     "slot": "morning",
     "title": "💀 Nadie aguanta este silencio",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "👀 Algo imita tus pasos",
     "video_id": "SGZ7848CyQo"
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "evening",
+    "title": "🧠 ¿Por qué no recuerdas nada?",
+    "video_id": "0ZkOZgfy9J8"
   }
 ]
