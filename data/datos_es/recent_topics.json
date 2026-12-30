@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-20",
-    "slot": "morning",
-    "title": "💀 Tu cerebro te odia",
-    "video_id": "a1Wf7kyWAFk"
-  },
-  {
-    "date": "2026-12-20",
     "slot": "afternoon",
     "title": "🛑 Esta trampa mental te destruye",
     "video_id": "gFizkluRrPw"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Tu cerebro oculta esto",
     "video_id": "Qc4SWyFwov0"
+  },
+  {
+    "date": "2026-12-30",
+    "slot": "afternoon",
+    "title": "⚠️ Nadie te dice la verdad",
+    "video_id": "ni83znBp434"
   }
 ]
