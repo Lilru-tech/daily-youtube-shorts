@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-19",
-    "slot": "evening",
-    "title": "🧠 Tu mente te miente",
-    "video_id": "2R_sMgXn36o"
-  },
-  {
     "date": "2026-12-20",
     "slot": "morning",
     "title": "💀 Tu cerebro te odia",
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 Esto destruye tu mente",
     "video_id": "sKNO0T8mxY4"
+  },
+  {
+    "date": "2026-12-30",
+    "slot": "morning",
+    "title": "🧠 Tu cerebro oculta esto",
+    "video_id": "Qc4SWyFwov0"
   }
 ]
