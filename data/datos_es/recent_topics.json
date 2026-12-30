@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-20",
-    "slot": "afternoon",
-    "title": "🛑 Esta trampa mental te destruye",
-    "video_id": "gFizkluRrPw"
-  },
-  {
-    "date": "2026-12-20",
     "slot": "evening",
     "title": "🧠 Haces esto sin querer",
     "video_id": "foKnhf9tMHM"
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "⚠️ Nadie te dice la verdad",
     "video_id": "ni83znBp434"
+  },
+  {
+    "date": "2026-12-30",
+    "slot": "evening",
+    "title": "🧠 Haces esto sin darte cuenta",
+    "video_id": "Bq2SozilFqM"
   }
 ]
