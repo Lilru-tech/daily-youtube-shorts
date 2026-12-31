@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-21",
-    "slot": "morning",
-    "title": "What If You Fall Into a Volcano? 🌋",
-    "video_id": "2lYGA4edxMg"
-  },
-  {
-    "date": "2026-12-21",
     "slot": "afternoon",
     "title": "What If You Swallowed Antimatter? ⚛️",
     "video_id": "ftM4m_d5Ox0"
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "What If You Drank Boiling Lava? 🌋",
     "video_id": "AehAcP1cgOk"
+  },
+  {
+    "date": "2026-12-31",
+    "slot": "morning",
+    "title": "What If You Ate Antimatter? 💥",
+    "video_id": "dcxl9jawhNs"
   }
 ]
