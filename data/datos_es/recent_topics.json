@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-20",
-    "slot": "evening",
-    "title": "🧠 Haces esto sin querer",
-    "video_id": "foKnhf9tMHM"
-  },
-  {
     "date": "2026-12-21",
     "slot": "morning",
     "title": "🧠 Esto arruina tu memoria",
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Haces esto sin darte cuenta",
     "video_id": "Bq2SozilFqM"
+  },
+  {
+    "date": "2026-12-31",
+    "slot": "morning",
+    "title": "🧠 La trampa de tu mente",
+    "video_id": "zIH-p749FTI"
   }
 ]
