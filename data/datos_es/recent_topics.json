@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-22",
-    "slot": "morning",
-    "title": "🧠 Nadie te dice esto",
-    "video_id": "PulAWizPxx8"
-  },
-  {
-    "date": "2026-12-22",
     "slot": "afternoon",
     "title": "🛑 Esta mentira domina tu mente",
     "video_id": "AZs_nk3LH1I"
@@ -178,5 +172,11 @@
     "slot": "afternoon",
     "title": "🧠 Tu cerebro odia la verdad",
     "video_id": "h43HOWIDROg"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "evening",
+    "title": "🧠 Tu cerebro inventa recuerdos",
+    "video_id": "uxyBwd-NjxU"
   }
 ]
