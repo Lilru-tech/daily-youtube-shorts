@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-22",
-    "slot": "evening",
-    "title": "🤯 Tu mente te manipula...",
-    "video_id": "F6mWAeYRGes"
-  },
-  {
-    "date": "2026-12-22",
     "slot": "morning",
     "title": "🧠 Nadie te dice esto",
     "video_id": "PulAWizPxx8"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "🧠 Esto destruye tu memoria",
     "video_id": "ea7ezwJXW7c"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "afternoon",
+    "title": "🧠 Tu cerebro odia la verdad",
+    "video_id": "h43HOWIDROg"
   }
 ]
