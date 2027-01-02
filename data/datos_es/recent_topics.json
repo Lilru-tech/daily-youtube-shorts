@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "slot": "afternoon",
-    "title": "🛑 Esta mentira domina tu mente",
-    "video_id": "AZs_nk3LH1I"
-  },
-  {
     "date": "2026-12-23",
     "slot": "morning",
     "title": "🧠 Tu cerebro te oculta todo",
@@ -178,5 +172,11 @@
     "slot": "evening",
     "title": "🧠 Tu cerebro inventa recuerdos",
     "video_id": "uxyBwd-NjxU"
+  },
+  {
+    "date": "2027-01-02",
+    "slot": "morning",
+    "title": "⚠️ Nadie nota esta mentira",
+    "video_id": "D-CekLT-iDM"
   }
 ]
