@@ -1,12 +1,6 @@
 [
   {
     "date": "2026-12-23",
-    "slot": "morning",
-    "title": "🧠 Tu cerebro te oculta todo",
-    "video_id": "TrTG8lYhw9M"
-  },
-  {
-    "date": "2026-12-23",
     "slot": "afternoon",
     "title": "🤔 ¿Por qué me miras así?",
     "video_id": "HM8LLXnJIgc"
@@ -178,5 +172,11 @@
     "slot": "morning",
     "title": "⚠️ Nadie nota esta mentira",
     "video_id": "D-CekLT-iDM"
+  },
+  {
+    "date": "2027-01-02",
+    "slot": "afternoon",
+    "title": "💀 La sombra no era mia",
+    "video_id": "dXKP7PI4akU"
   }
 ]
